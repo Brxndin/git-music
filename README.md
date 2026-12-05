@@ -18,3 +18,7 @@ Repositório criado para testar e aprender as funcionalidades do Git e GitHub. A
 - Bleed - Enervation
 
 ### BreakCore
+
+- cast heal - run to her
+- beau, AKIBA - webdreamer (2005)
+- Kanpeki, SPXRXT - Starcruiser
