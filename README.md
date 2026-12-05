@@ -8,4 +8,8 @@ Repositório criado para testar e aprender as funcionalidades do Git e GitHub. A
 
 ### Shoegaze
 
+- Narrow Head - Stay
+- Trauma Ray - Elegy
+- Bleed - Enervation
+
 ### BreakCore
