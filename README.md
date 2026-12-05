@@ -6,6 +6,10 @@ Repositório criado para testar e aprender as funcionalidades do Git e GitHub. A
 
 ### Clássicas
 
+- Erik Satie - Gnossienne No. 1
+- Robert Schumann - Waldszenen, Op. 82: No 7 "Vogel als Prophet"
+- Francis Poulenc - Nocturne No. 4 en ut mineur "Bal fantôme"
+
 ### Shoegaze
 
 - Narrow Head - Stay
